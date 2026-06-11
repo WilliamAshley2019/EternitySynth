@@ -1,0 +1,48 @@
+{
+  "Name": "EternitySynth",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "William Ashley Music",
+    "URL": "http://williamashley.music",
+    "E-Mail": "contact@williamashley.music",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB4D616E754C737678",
+      "Category": "Audio Module Class",
+      "Name": "EternitySynth",
+      "Vendor": "William Ashley Music",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD4D616E754C737678",
+      "Category": "Component Controller Class",
+      "Name": "EternitySynth",
+      "Vendor": "William Ashley Music",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
